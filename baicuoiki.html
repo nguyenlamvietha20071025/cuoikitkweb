@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio cá nhân của Nguyễn Lâm Việt Hà">
+  <title>Portfolio - Nguyễn Lâm Việt Hà</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ĐẦU TRANG -->
+  <header>
+    <a class="logo" href="#trang-chu">Việt Hà</a>
+    <button class="nut nut-menu" id="nutMenu">Menu</button>
+    <nav class="menu" id="menu">
+      <a href="#trang-chu">Trang chủ</a>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#ky-nang">Kỹ năng</a>
+      <a href="#du-an">Dự án</a>
+      <a href="#lien-he">Liên hệ</a>
+      <a href="cv.pdf" download>Tải CV</a>
+      <button class="nut" id="nutGiaoDien">Giao diện tối</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- GIỚI THIỆU ĐẦU TRANG -->
+    <section id="trang-chu" class="gioi-thieu-dau">
+      <div>
+        <h1>Nguyễn Lâm Việt Hà</h1>
+        <h2>Sinh viên Công nghệ thông tin - Định hướng Kỹ sư phần mềm</h2>
+        <p>Xin chào! Mình là sinh viên Công nghệ thông tin, thích tự tìm tòi điều mới. Mình đang học HTML, CSS và JavaScript để làm ra những trang web gọn gàng, dễ dùng.</p>
+        <a class="nut" href="#du-an">Xem dự án</a>
+        <a class="nut nut-vien" href="#lien-he">Liên hệ</a>
+      </div>
+      <img class="anh-dai-dien" src="avatar.jpg" alt="Ảnh đại diện">
+    </section>
+
+    <!-- GIỚI THIỆU BẢN THÂN -->
+    <section id="gioi-thieu">
+      <h2>Giới thiệu bản thân</h2>
+      <p>Mình là Nguyễn Lâm Việt Hà, sinh viên ngành Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật, khóa học 2025 - 2029. Mình định hướng trở thành kỹ sư phần mềm. Trong quá trình học, mình đã làm các bài tập như trang web bán quần áo, trang giải toán bằng JavaScript và trang giới thiệu FlowAI. Qua đó mình hiểu hơn về cách tạo cấu trúc trang bằng HTML, trình bày bằng CSS và xử lý dữ liệu bằng JavaScript. Mình có tinh thần kỷ luật, thích tự học và hòa đồng khi làm việc nhóm. Mình cũng thích dùng AI để học thêm các kỹ năng bổ ích. Trước mắt, mình đang cố gắng nâng điểm GPA lên cao nhất có thể.</p>
+
+      <div class="luoi">
+        <div class="the">
+          <h3>Học vấn</h3>
+          <p>Trường Đại học Sư phạm Kỹ thuật</p>
+          <p>Ngành: Công nghệ thông tin</p>
+          <p>Thời gian: 2025 - 2029</p>
+        </div>
+        <div class="the">
+          <h3>Điểm mạnh</h3>
+          <ul>
+            <li>Có tinh thần kỷ luật, tự tìm tòi học hỏi những điều mới</li>
+            <li>Có khả năng làm việc nhóm, hòa đồng với đồng nghiệp</li>
+          </ul>
+        </div>
+        <div class="the">
+          <h3>Mục tiêu ngắn hạn</h3>
+          <p>Cố gắng nỗ lực nâng điểm GPA lên cao nhất có thể</p>
+          <a href="cv.pdf" target="_blank">Xem CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KỸ NĂNG -->
+    <section id="ky-nang">
+      <h2>Kỹ năng</h2>
+
+      <h3>Chuyên môn</h3>
+      <div class="danh-sach-ky-nang">
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">&lt;/&gt;</span>
+          <div class="noi-dung-ky-nang">
+            <h4>HTML5 và CSS3</h4>
+            <p>Dựng bố cục responsive và trình bày giao diện cho web bán hàng, portfolio.</p>
+            <div class="thanh"><div class="thanh-day" style="width: 25%;"></div></div>
+          </div>
+        </div>
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">JS</span>
+          <div class="noi-dung-ky-nang">
+            <h4>JavaScript</h4>
+            <p>Xử lý sự kiện, lọc dự án, hộp thoại chi tiết và kiểm tra biểu mẫu.</p>
+            <div class="thanh"><div class="thanh-day" style="width: 22%;"></div></div>
+          </div>
+        </div>
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">JV</span>
+          <div class="noi-dung-ky-nang">
+            <h4>Java (OOP)</h4>
+            <p>Lớp, kế thừa, đa hình, interface, đọc ghi file trong bài toán quản lý sách.</p>
+            <div class="thanh"><div class="thanh-day" style="width: 21%;"></div></div>
+          </div>
+        </div>
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">SQL</span>
+          <div class="noi-dung-ky-nang">
+            <h4>SQL (SQL Server)</h4>
+            <p>Thiết kế bảng, khóa ngoại, thêm sửa xóa và truy vấn dữ liệu.</p>
+            <div class="thanh"><div class="thanh-day" style="width: 30%;"></div></div>
+          </div>
+        </div>
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">GIT</span>
+          <div class="noi-dung-ky-nang">
+            <h4>Git &amp; GitHub</h4>
+            <p>Quản lý phiên bản mã nguồn và đăng tải dự án cá nhân trên GitHub.</p>
+            <div class="thanh"><div class="thanh-day" style="width: 50%;"></div></div>
+          </div>
+        </div>
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">AI</span>
+          <div class="noi-dung-ky-nang">
+            <h4>Vibe code</h4>
+            <p>Dùng AI hỗ trợ viết code nhanh và kiểm tra lại kết quả chạy.</p>
+            <div class="thanh"><div class="thanh-day" style="width: 98%;"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <h3>Bổ trợ</h3>
+      <div class="danh-sach-ky-nang">
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">TEAM</span>
+          <div>
+            <h4>Làm việc nhóm</h4>
+            <p>Hòa đồng, phối hợp tốt với mọi người khi làm bài tập nhóm.</p>
+          </div>
+        </div>
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">SELF</span>
+          <div>
+            <h4>Tự học</h4>
+            <p>Chủ động tìm hiểu điều mới, biết dùng AI để hỗ trợ học tập.</p>
+          </div>
+        </div>
+        <div class="the the-ky-nang">
+          <span class="ky-hieu">DISC</span>
+          <div>
+            <h4>Kỷ luật</h4>
+            <p>Có ý thức và trách nhiệm trong học tập, hoàn thành đúng hạn.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DỰ ÁN -->
+    <section id="du-an">
+      <h2>Dự án cá nhân</h2>
+      <div>
+        <button class="loc dang-chon" value="tatca">Tất cả</button>
+        <button class="loc" value="web">Website</button>
+        <button class="loc" value="app">Ứng dụng</button>
+      </div>
+
+      <div class="luoi">
+        <article class="the web">
+          <img src="du-an-1.jpg" alt="Ảnh dự án 1">
+          <h3>Web bán quần áo</h3>
+          <p>Mục tiêu: Làm mẫu web bán quần áo ở trình độ sinh viên</p>
+          <p>Công nghệ: HTML, CSS</p>
+          <p>Vai trò: Viết code HTML</p>
+          <a href="https://github.com/nguyenlamvietha20071025/cuoikitkweb/blob/main/07-VietHa-CSS-BT7%201/VietHa/07-VietHa-CSS-BT7.html" target="_blank">Mã nguồn</a>
+          <button class="nut nut-chi-tiet">Xem chi tiết</button>
+        </article>
+
+        <article class="the app">
+          <img src="du-an-2.png" alt="Ảnh dự án 2">
+          <h3>Giải toán bằng JavaScript</h3>
+          <p>Mục tiêu: Làm trang web dùng JavaScript để giải toán</p>
+          <p>Công nghệ: HTML, JavaScript</p>
+          <p>Vai trò: Viết code HTML</p>
+          <a href="https://github.com/nguyenlamvietha20071025/cuoikitkweb/blob/main/07-VietHa-Javascript-BT1/07-VietHa-Javascript-BT1/baitap.html" target="_blank">Mã nguồn</a>
+          <button class="nut nut-chi-tiet">Xem chi tiết</button>
+        </article>
+
+        <article class="the web">
+          <img src="du-an-3.png" alt="Ảnh dự án 3">
+          <h3>Trang giới thiệu FlowAI</h3>
+          <p>Mục tiêu: Thực hành bố cục và bảng dữ liệu phức tạp bằng HTML</p>
+          <p>Công nghệ: HTML thuần</p>
+          <p>Vai trò: Thiết kế và code toàn bộ giao diện</p>
+          <a href="https://github.com/nguyenlamvietha20071025/cuoikitkweb/blob/main/07-VietHa-HTML-BT3.html" target="_blank">Mã nguồn</a>
+          <button class="nut nut-chi-tiet">Xem chi tiết</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- HỌC VẤN VÀ HOẠT ĐỘNG -->
+    <section id="hoc-van">
+      <h2>Học vấn và hoạt động</h2>
+      <ul>
+        <li><strong>2025 - Trường Đại học Sư phạm Kỹ thuật:</strong> Bắt đầu học ngành Công nghệ thông tin.</li>
+        <li><strong>2026 - Bài tập trên MS Teams:</strong> Hoàn thiện các bài web bán quần áo, giải toán bằng JavaScript và FlowAI.</li>
+        <li><strong>2026 - Học phần Thiết kế web (126KDTKW03):</strong> Xây dựng website portfolio cá nhân.</li>
+      </ul>
+    </section>
+
+    <!-- LIÊN HỆ -->
+    <section id="lien-he">
+      <h2>Liên hệ</h2>
+      <p>Email: <a href="mailto:nguyenlamvietha20071025@gmail.com">nguyenlamvietha20071025@gmail.com</a></p>
+      <p><a href="https://github.com/nguyenlamvietha20071025" target="_blank">GitHub</a> | <a href="https://www.facebook.com/vitha.1025" target="_blank">Facebook</a></p>
+
+      <form id="formLienHe" novalidate>
+        <label for="hoTen">Họ tên</label>
+        <input type="text" id="hoTen">
+        <p class="loi" id="loiHoTen"></p>
+
+        <label for="email">Email</label>
+        <input type="text" id="email">
+        <p class="loi" id="loiEmail"></p>
+
+        <label for="chuDe">Chủ đề</label>
+        <input type="text" id="chuDe">
+        <p class="loi" id="loiChuDe"></p>
+
+        <label for="noiDung">Nội dung</label>
+        <textarea id="noiDung" rows="5"></textarea>
+        <p class="loi" id="loiNoiDung"></p>
+
+        <button class="nut" type="submit">Gửi</button>
+        <p class="thanh-cong" id="thongBao"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- CHÂN TRANG -->
+  <footer>
+    <p>Nguyễn Lâm Việt Hà - <span id="nam"></span></p>
+    <p><a href="https://github.com/nguyenlamvietha20071025" target="_blank">GitHub</a> | <a href="https://www.facebook.com/vitha.1025" target="_blank">Facebook</a></p>
+    <p>Nguồn hình ảnh: ảnh minh họa tạm (tự tạo)</p>
+    <button class="nut" id="nutVeDau">Về đầu trang</button>
+  </footer>
+
+  <!-- HỘP THOẠI CHI TIẾT DỰ ÁN -->
+  <div class="hop-thoai" id="hopThoai">
+    <div class="hop-thoai-noi-dung">
+      <h3 id="tieuDeDuAn"></h3>
+      <img id="anhDuAn" src="" alt="Ảnh dự án">
+      <p><strong>Bài toán:</strong> <span id="baiToan"></span></p>
+      <p><strong>Chức năng chính:</strong> <span id="chucNang"></span></p>
+      <p><strong>Đóng góp cá nhân:</strong> <span id="dongGop"></span></p>
+      <p><strong>Khó khăn và cách xử lý:</strong> <span id="khoKhan"></span></p>
+      <p><strong>Kết quả hoặc bài học:</strong> <span id="ketQua"></span></p>
+      <button class="nut" id="nutDong">Đóng</button>
+    </div>
+  </div>
+
+  <!-- HỘP THOẠI XEM FULL ẢNH -->
+  <div class="hop-thoai" id="hopThoaiAnh">
+    <img class="anh-full" id="anhFull" src="" alt="Ảnh đầy đủ">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
